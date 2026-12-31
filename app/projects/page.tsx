@@ -13,14 +13,12 @@ const projects = [
     summary: "Page for an imaginary space travel agency",
     img: spaceTravel,
     github: "https://github.com/hasithajayasundara/frontend-mentor-mini-projects/tree/main/space-travel",
-    link: "https://sthnj.netlify.app/",
   },
   {
     title: "Manage landing page",
     summary: "Landing page for an imaginary company",
     img: manageLandingPage,
     github: "https://github.com/hasithajayasundara/frontend-mentor-mini-projects/tree/main/manage-landing-page",
-    link: "https://managelphnj.netlify.app/",
   },
   {
     title: "Slack Clone",
@@ -33,7 +31,6 @@ const projects = [
     summary: "Landing page for real estate service",
     img: nexter,
     github: "https://github.com/hasithajayasundara/websites-html-css-js/tree/main/nexter",
-    link: "https://nextor-hnj.netlify.app/",
   },
 ];
 
@@ -50,7 +47,6 @@ const Projects = () => {
                 summary={project.summary}
                 img={project.img}
                 github={project.github}
-                link={project.link}
               />
             </div>
           ))}

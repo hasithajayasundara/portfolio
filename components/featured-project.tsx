@@ -26,7 +26,7 @@ export const FeaturedProject = ({
         sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
       />
       <div className="w-full flex flex-col items-start justify-between p-4">
-        <Link href={link ?? ''} target="_blank" className="hover:underline underline-offset-2">
+        <Link href={link ?? github ?? ''} target="_blank" className="hover:underline underline-offset-2">
           <h2 className="mt-2 w-full text-left text-2xl font-bold sm:text-sm">
             {title}
           </h2>
